@@ -1,6 +1,6 @@
 module github.com/Reeceeboii/Pi-CLI
 
-go 1.18
+go 1.25.0
 
 require (
 	github.com/buger/jsonparser v1.1.1
@@ -9,7 +9,7 @@ require (
 	github.com/mattn/go-sqlite3 v1.14.17
 	github.com/urfave/cli/v2 v2.25.7
 	github.com/zalando/go-keyring v0.2.3
-	golang.org/x/text v0.10.0
+	golang.org/x/text v0.39.0
 )
 
 require (
